@@ -18,8 +18,6 @@ La virtualisation par conteneur est une méthode de cloisonnement au niveau du s
    a.Principe
 Un conteneur est une enveloppe permettant de packager une application avec juste ce dont elle a besoin pour fonctionner. Faire tourner des environnements isolés les uns des autres dans des conteneurs tout en se partageant le même noyau (Le kernel).
 
-D:\My DOCUMENTS\TAF DE RECHERCHE - DEV WEB AVANCE
-
 Le conteneur virtualise seulement l’environnement d’exécution (comme le processeur, la mémoire vive ou le système de fichiers) et ne virtualise pas toute la machine notamment un nouvel OS comme pour une machine virtuelle. Il est plus léger comme la machine virtuelle ce qui permet de créer beaucoup plus de conteneurs que de machines virtuelles sur un serveur.
 
 2. Kubernetes
