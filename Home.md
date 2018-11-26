@@ -7,7 +7,9 @@ I - PRÉSENTATION
   * Principe
   * Kubernete
 * Composants de Kubernetes
+
 II - AVANTAGES
+
 III - INCONVENIENTS
 
 I - PRÉSENTATION
@@ -38,17 +40,17 @@ Avec Kubernetes, le développeur ne s’occupe plus de la gestion des machines v
   
   a.Composants de Kubernetes
 
-****Master : Le système qui commande et contrôle toutes les autres machines du cluster. Un cluster Kubernetes hautement disponible réplique les fonctions du master sur les différentes machines, mais seul un master à la fois exécute le controller-manager et le scheduler.
+* Master : Le système qui commande et contrôle toutes les autres machines du cluster. Un cluster Kubernetes hautement disponible réplique les fonctions du master sur les différentes machines, mais seul un master à la fois exécute le controller-manager et le scheduler.
 
-****Noeuds : Il peut s’agir de machines physiques ou virtuelles. Les noeuds quant à eux exécutent des pods.
+* Noeuds : Il peut s’agir de machines physiques ou virtuelles. Les noeuds quant à eux exécutent des pods.
 
-****Pods : les objets Kubernetes les plus basiques pouvant être créés ou gérés. Chaque pod représente une seule instance d’une application ou d’un processus en cours d’exécution sur Kubernetes, et se constitue d’un ou plusieurs containers. Tous les containers sont lancés et répliqués en groupe dans le pod. Ainsi, l’utilisateur peut se concentrer sur l’application plutôt que sur les containers.
+* Pods : les objets Kubernetes les plus basiques pouvant être créés ou gérés. Chaque pod représente une seule instance d’une application ou d’un processus en cours d’exécution sur Kubernetes, et se constitue d’un ou plusieurs containers. Tous les containers sont lancés et répliqués en groupe dans le pod. Ainsi, l’utilisateur peut se concentrer sur l’application plutôt que sur les containers.
 
-****Le Controller : Il peut s’agir de machines physiques ou virtuelles. Les nœuds quant à eux exécutent des pods : les objets Kubernetes les plus basiques pouvant être créés ou gérés. Chaque pod représente une seule instance d’une application ou d’un processus en cours d’exécution sur Kubernetes, et se constitue d’un ou plusieurs containers. Tous les containers sont lancés et répliqués en groupe dans le pod. Ainsi, l’utilisateur peut se concentrer sur l’application plutôt que sur les containers.
+* Le Controller : Il peut s’agir de machines physiques ou virtuelles. Les nœuds quant à eux exécutent des pods : les objets Kubernetes les plus basiques pouvant être créés ou gérés. Chaque pod représente une seule instance d’une application ou d’un processus en cours d’exécution sur Kubernetes, et se constitue d’un ou plusieurs containers. Tous les containers sont lancés et répliqués en groupe dans le pod. Ainsi, l’utilisateur peut se concentrer sur l’application plutôt que sur les containers.
 
-****Le Scheduler : répartit les workloads entre les nœuds pour assurer l’équilibre entre les ressources, et garantir que les déploiements correspondent aux besoins des applications. 
+* Le Scheduler : répartit les workloads entre les nœuds pour assurer l’équilibre entre les ressources, et garantir que les déploiements correspondent aux besoins des applications. 
 
-****Le controller manager quant à lui assure que l’état du système (applications, workloads…) correspond à l’état désiré défini dans les paramètres de configuration Etcd.
+* Le controller manager quant à lui assure que l’état du système (applications, workloads…) correspond à l’état désiré défini dans les paramètres de configuration Etcd.
 
 II - PRÉSENTATION
 
